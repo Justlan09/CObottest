@@ -1,0 +1,17 @@
+PROGRAM IPL_WIWA_Cobot_cfg
+
+VAR
+	SelSig :INTEGER
+	OpenDo:INTEGER
+	ClosDo:INTEGER
+	StatDi:INTEGER
+	OpenSprayDo:INTEGER
+	CloseSprayDo:INTEGER
+	StartFlushDo:INTEGER
+	StopFlushDo:INTEGER
+	TurnTableLeft:INTEGER
+	TurnTableRight:INTEGER
+
+BEGIN
+	
+END IPL_WIWA_Cobot_cfg

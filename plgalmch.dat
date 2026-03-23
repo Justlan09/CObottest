@@ -1,0 +1,5 @@
+NAME,"SmplGrp"
+$1,WARN,"%s"
+$2,PAUSE,"DI[%s] is ON"
+$3,PAUSE,"RI[1] is ON"
+END

@@ -1,0 +1,3 @@
+<FanucMenu Name="FANUC_SmplGrp">
+<FanucMenuItem Header="{{Sample_dict.sample_menu_item}}" Screen="FANUC_SmplGrp/Sample_Config.stm" />
+</FanucMenu>

@@ -1,0 +1,5 @@
+NAME,"サンプルグリップ"
+$1,WARN,"%s"
+$2,PAUSE,"DI[%s]がONです"
+$3,PAUSE,"RI[1]がONです"
+END

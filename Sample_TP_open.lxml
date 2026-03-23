@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="{{ienc.ienc_xml_encoding}}"?>
+<editor>
+  <instruction type="normal" section="cat_plugin">
+    <iconfile>SmplGrp_open.png</iconfile>
+    <icontext>{{Sample_dict.gripper_open}}</icontext>
+    <program>IPL_FANUC_SMPLGRP_OPEN.tp</program>
+    <detail>
+      <title>{{Sample_dict.gripper_open_title}}</title>
+      <src>Sample_TP_detail.stm</src>
+      <init func="dropAdvInstData" param="0,0.1,10,0,'Interface is not selected'"></init>
+      <disp>dispAdvInstData</disp>
+    </detail>
+  </instruction>
+</editor>

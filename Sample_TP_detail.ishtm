@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="<!-- #echo var={_CHARSET} -->">
+    <link rel="stylesheet" href="/frh/ihmi/ihmicomponentstyl.css" />
+    <link rel="stylesheet" type="text/css" href="/frh/ihmi/ihmicomponentfrm.css" />
+    <title>FANUC SampleGrip Control</title>
+    <style type="text/css">
+    .titlename {
+      position: fixed;
+      top: 10px;
+    }
+    .labelTitle {
+      font-size: 22px;
+      text-decoration: underline;
+      margin: 0px 0px 0px 20px;
+      background-color: #e1e7ec;
+      z-index: 10;
+    }
+    #sampleImageA {
+      position: absolute;
+      top: 100px;
+      left: 540px;
+    }
+    #sampleImageB {
+      position: absolute;
+      top: 250px;
+      left: 540px;
+    }
+    .formLine {
+      margin: 40px 0 0 20px;
+      min-width: 600px;
+      font-size: 20px;
+      padding-left: 12px;
+      padding-right: 10px;
+      margin-left: 30px;
+    }
+    .formLine2 {
+      margin: 40px 0 0 20px;
+      width: 450px;
+      font-size: 20px;
+      padding-left: 12px;
+      padding-right: 10px;
+      margin-left: 30px;
+    }
+    .content {
+      z-index: 40;
+      position: absolute;
+      height: 100%;
+      width: calc(100% - 9px);
+      top:0;
+      left:0;
+      display:inline-block;
+      text-align: left;
+      flex-wrap:wrap;
+      overflow-x:hidden;
+      overflow-y:scroll;
+      user-select: none;
+    }
+    .gripButton {
+      font-size: 25px;
+      margin-top: 0px;
+      letter-spacing: 5px;
+    }
+    </style>
+  </head>
+  <body>
+    <div class="content">
+      <div id="labelTitle" class="labelTitle titlename">
+        <label id="label1"></label>
+      </div>
+      <div id="sampleImageA">
+        <img src="sample_img_a.png" width="200px">
+      </div>
+      <div id="sampleImageB">
+        <img src="sample_img_b.png" width="200px">
+      </div>
+      <div class="formLine2">
+        <ihmi type="listSelect" designpattern="touch" id="selectList" icon="true" horizontal="true">
+          <ihmi type="listSelectOption" value="0">{{Sample_dict.list1}}</ihmi>
+          <ihmi type="listSelectOption" value="1">{{Sample_dict.list2}}</ihmi>
+        </ihmi>
+      </div>
+      <div class="formLine">
+        <label for="setParamReal">{{Sample_dict.set_param_real}}</label>
+        <ihmi type="textboxReal" designpattern="touch" id="setParamReal" decimals="1" buttons="step2" step1="0.1" step2="1" inputType="tel" width="80px"></ihmi>
+      </div>
+      <div class="formLine">
+        <label for="setParamInt">{{Sample_dict.set_param_int}}</label>
+        <ihmi type="textboxInteger" designpattern="touch" id="setParamInt" buttons="step2" step1="1" step2="10" inputType="number" width="80px"></ihmi>
+      </div>
+      <div class="formLine">
+        <p class="header4">{{Sample_dict.gripper_if_select}}</p>
+        <ihmi type="select" designpattern="touch" id="SelSig">
+          <ihmi type="selectOption" value="0">{{Sample_dict.gripper_if_select_sel}}</ihmi>
+          <ihmi type="selectOption" value="1">{{Sample_dict.gripper_if_select_do}}</ihmi>
+          <ihmi type="selectOption" value="2">{{Sample_dict.gripper_if_select_ro}}</ihmi>
+        </ihmi>
+      </div>
+      <div class="formLine">
+        <label for="setParamStr">{{Sample_dict.set_param_str}}</label>
+        <ihmi type="textboxString" id="setParamStr" mode="allallowed" designpattern="touch" width="500px" unSelect="true"></ihmi>
+      </div>
+      <div class="formLine">
+         <ihmi type="button" id="openBtn" class="gripButton" imageleft="open.png" designpattern="touch" width="220px" height="160px">{{Sample_dict.gripper_open_button}}</ihmi>
+         <ihmi type="button" id="closeBtn" class="gripButton" imageleft="close.png" designpattern="touch" width="220px" height="160px">{{Sample_dict.gripper_close_button}}</ihmi>
+      </div>
+    </div>
+  <script src = "Sample_TP_detail.js"></script>
+  </body>
+</html>

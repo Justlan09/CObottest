@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{{Sample_dict.h1}}</title>
+  <meta charset="<!-- #echo var={_CHARSET} -->">
+  <link rel="stylesheet" type="text/css" href="/frh/ihmi/ihmicomponentstyl.css" />
+  <link rel="stylesheet" type="text/css" href="/frh/ihmi/ihmicomponentfrm.css" />
+
+  <style>
+    body {
+      padding-bottom: 0px;
+    }
+    .sampleImage {
+      position: absolute;
+      top: 30px;
+      left: 400px;
+    }
+    h2 {
+      text-align: left;
+      line-height: 1.5;
+    }
+    .content {
+      margin-left: 50px;
+      margin-right: 50px;
+      padding: 10px;
+      padding-bottom: 80px;
+    }
+    .header4 {
+      font-size: 24px;
+      padding-left: 12px;
+    }
+    table {
+      border-collapse: separate;
+      border-spacing: 5px 5px;
+      margin-left: 10px;
+      width: 700px;
+    }
+    th {
+      width: 40%;
+      padding-left: 10px;
+      text-align: left;
+    }
+    td {
+      padding: auto;
+    }
+    .formLine {
+      min-width: 600px;
+      font-size: 20px;
+      text-align: left;
+    }
+    .gripperButton {
+      font-size: 25px;
+      margin-top: 0px;
+      letter-spacing: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="content">
+    <div class="sampleImage">
+      <img src="sample_img_a.png" width="160px">
+      <img src="sample_img_b.png" width="160px">
+    </div>
+    <div style="height: 150px;">
+      <h2>{{Sample_dict.h2}}</h2>
+      <table>
+        <tr>
+          <td><ihmi type="select" designpattern="touch" id="SelSig">
+            <ihmi type="selectOption" value="0">{{Sample_dict.gripper_if_select_sel}}</ihmi>
+            <ihmi type="selectOption" value="1">{{Sample_dict.gripper_if_select_do}}</ihmi>
+            <ihmi type="selectOption" value="2">{{Sample_dict.gripper_if_select_ro}}</ihmi>
+          </ihmi></td>
+        </tr>
+      </table>
+    </div>
+    <h2>{{Sample_dict.h3}}</h2>
+    <table>
+      <tr>
+        <th><label for="OpenDo" class="header4">{{Sample_dict.gripper_open_do_idx}}</label></th>
+        <td>
+          <label for="OpenDo">DO[</label>
+        </td>
+        <td>
+          <ihmi type="textboxInteger" designpattern="touch" id="OpenDo" units="]" buttons="step" inputType="number" width="60px"></ihmi>
+        </td>
+      </tr>
+      <tr>
+        <th><label for="ClosDo" class="header4">{{Sample_dict.gripper_close_do_idx}}</label></th>
+        <td>
+          <label for="ClosDo">DO[</label>
+        </td>
+        <td>
+          <ihmi type="textboxInteger" designpattern="touch" id="ClosDo" units="]" buttons="step" inputType="number" width="60px"></ihmi>
+        </td>
+      </tr>
+      <tr>
+        <th><label for="StatDi" class="header4">{{Sample_dict.gripper_status_di_idx}}</label></th>
+        <td>
+          <label for="StatDi">DI[</label>
+        </td>
+        <td>
+          <ihmi type="textboxInteger" designpattern="touch" id="StatDi" units="]" buttons="step" inputType="number" width="60px"></ihmi>
+        </td>
+      </tr>
+    </table>
+    <h2>{{Sample_dict.h4}}</h2>
+    <div class="formLine">
+      <ihmi type="button" id="openBtn" class="gripperButton" imageleft="open.png" designpattern="touch" width="220px" height="160px">{{Sample_dict.gripper_open_button}}</ihmi>
+      <ihmi type="button" id="closeBtn" class="gripperButton" imageleft="close.png" designpattern="touch" width="220px" height="160px">{{Sample_dict.gripper_close_button}}</ihmi>
+    </div>
+  </div>
+
+  <script src="Sample_Config.js"></script>
+</body>
+</html>
